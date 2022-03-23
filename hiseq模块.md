@@ -1,0 +1,5 @@
+rnaseq 
+chip
+atac 
+cnr 
+...
